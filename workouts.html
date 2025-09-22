@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bite ~ Workout Planner</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+
+    <link rel="stylesheet" href="./styles/workout.css">
+    <link href="https://fonts.googleapis.com/css2?family=Neuton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+    <script src="./scripts/workout.js" defer ></script>
+</head>
+<body>
+    <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GreenBite ~ Workout Planner</div>
+      <ul class="nav-links">
+        <li><a href="./index.html" >Home</a></li>
+        <li><a href="./recipes.html" >Recipes</a></li>
+        <li><a href="./NutriCal.html" >Nutrition Calculator</a></li>
+        <li><a href="./workouts.html" class="active">Workouts</a></li>
+        <li><a href="./mindfullness.html">Mindfulness</a></li>
+        <li><a href="./contact.html">Contact and Feedbacks</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+  <section class="page-header" >
+    <h1> Workout Generator</h1>
+    <h3 > Create your own customized workout plan and keep it going.</h3>
+  </section>
+
+  <section class="workout-form">
+    <h2>Select the Workouts you prefer</h2>
+
+    <form id="workout-form">
+    <fieldset>
+      <h3> <b>Choose your body part</b> </h3><br><br>
+      <label><input type="checkbox" name="body" value="arms">Arms workout</label><br>
+      <label><input type="checkbox" name="body" value="legs">Legs workout</label><br>
+      <label><input type="checkbox" name="body" value="chest">Chest workout</label><br>
+      <label><input type="checkbox" name="body" value="shoulders">shoulders workout</label><br>
+      <label><input type="checkbox" name="body" value="fullbody">fullbody workout</label><br>
+
+    </fieldset>
+    <br>
+    <fieldset>
+       <h3> <b>Choose equipments needed</b> </h3><br><br>
+      <label><input type="checkbox" name="equipment" value="none">No equipments</label><br>
+      <label><input type="checkbox" name="equipment" value="dumbells">Dumbells</label><br>
+      <label><input type="checkbox" name="equipment" value="plates">Plates</label><br>
+      <label><input type="checkbox" name="equipment" value="bench">benches</label><br>
+      <label><input type="checkbox" name="equipment" value="bars">bars</label><br>
+
+    </fieldset><br>
+    <button type="submit" class="btn1">Create my workout plan</button>
+    </form>
+  </section>
+
+  <div class="workout-grid" id="workout-output"></div>
+  
+
+    <!-- Footer -->
+  
+    <footer style="background-color: #111; color: #eee; padding: 40px 20px;">
+        <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+
+        
+        <div style="flex: 1; min-width: 220px;">
+            <p>Live Better Everyday with  <br></p>
+            <h3 style="color: #72c59b;">Green Bite</h3>
+            <p style="line-height: 1.6;">
+                Today is the first day
+                of rest of your life. <br>
+                Love your life.. Live your life..
+            </p>
+        </div>
+
+        <div >
+            <img src="./images/GreenBiteLogo.png" alt="logo" width="150" height="150" ><br>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 220px;">
+             <h4>Contact Us</h4>
+            <p> Colombo, Sri Lanka</p>
+            <p>+94 11 225 2250</p>
+            <p>support@greenbite.lk</p>
+        </div>
+        <br>
+        </div>
+
+    <div class="wave"></div>
+    <div class="footer-content">
+      <div class="footer-links">
+
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </div>
+      
+    &copy; GreenBite. All rights reserved. 
+    </div>
+  </footer>
+    
+</body>
+</html>

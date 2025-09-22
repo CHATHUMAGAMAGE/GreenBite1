@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bite ~ Nutrition Calculator</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/nutricalc.css">
+    <script src="./scripts/nutrical.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Neuton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GreenBite ~ Nutrition Calculator</div>
+      <ul class="nav-links">
+        <li><a href="./index.html" >Home</a></li>
+        <li><a href="./recipes.html" >Recipes</a></li>
+        <li><a href="./NutriCal.html" class="active">Nutrition Calculator</a></li>
+        <li><a href="./workouts.html">Workouts</a></li>
+        <li><a href="./mindfullness.html">Mindfulness</a></li>
+        <li><a href="./contact.html">Contact and Feedbacks</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+
+    <h1>Calorie and Nutrition Calculator</h1>
+    <h3>Calculate your daily calorie intake and nutritional needs</h3><br>
+  
+  </section>
+  <br><br>
+
+  <hr style="max-width: 70%; margin: 3rem auto; border: 0; height: 1px; background: #ddd;">
+
+  
+  <section class="nutrition-facts">
+  <h2>Why Track Your Nutrition?</h2>
+  <p>
+    Tracking your calories and macronutrients helps you stay consistent with your health goals. 
+    Whether you’re trying to lose weight, gain muscle, or just feel better, 
+    knowing your daily intake is the first step toward progress.
+  </p>
+  <div class="fact-grid">
+    <div class="fact-card">
+      <h3> Carbohydrates</h3>
+      <p>Give your body energy for daily activities and workouts. Focus on whole grains, fruits, and vegetables.</p>
+    </div>
+    <div class="fact-card">
+      <h3> Protein</h3>
+      <p>Builds and repairs muscles, skin, and organs. Include lean meat, eggs, or plant-based protein sources.</p>
+    </div>
+    <div class="fact-card">
+      <h3> Healthy Fats</h3>
+      <p>Support brain function and hormone production. Choose avocados, nuts, olive oil, and fatty fish.</p>
+    </div>
+  </div>
+</section>
+
+    <form id="nutrical-form" class="nutrical-form" style="width: 50%; margin: auto;" novalidate>
+      
+      <div class="row">
+        <label>
+          Age:
+          <input type="number" id="age" name="age" min="10" max="120" required>
+        </label><br>
+
+        <label>Gender: </label>
+          <div class="radios">
+            <label><input type="radio" name="gender" value="male" required> Male</label>
+            <label><input type="radio" name="gender" value="female" required> Female</label>
+          </div>
+        
+      </div>
+
+      <div class="row">
+        <label>
+          Weight (kg):
+          <input type="number" id="weight" min="20" max="300" required>
+        </label><br>
+
+        <label>
+          Height (cm):
+          <input type="number" id="height" min="50" max="250" required>
+        </label>
+      </div>
+      <label>Activity Level:
+        <select id="activity" required>
+          <option value="" disabled selected>Please select your activity level</option>
+          <option value="1.2">Sedentary - little or no exercise(1.2)</option>
+          <option value="1.375">Lightly active - light exercise/sports 1-3 days/week(1.375)</option>
+          <option value="1.55">Moderately active - moderate exercise/sports 3-5 days/week(1.55)</option>
+          <option value="1.725">Very active - hard exercise/sports 6-7 days a week(1.725)</option>
+          <option value="1.9">Extra active - very hard exercise/sports & physical job or 2x training(1.9)</option>
+        </select>
+
+      </label>
+
+      <div class="actions">
+        <button type="submit" class="calc-btn">Calculate</button>
+        <button type="reset" id="reset-btn" class="reset-btn">Reset</button>
+
+      </div>
+      
+    </form>
+
+    <section id="nutrical-results" class="results-section" aria-live="polite" hidden>
+
+          <!-- Card 1: BMR -->
+          <div class="result-card">
+            <h2>BMR</h2>
+            <div class="value" id="bmr-value">0</div>
+            <small>Basal Metabolic Rate (kcal/day)</small>
+          </div>
+
+          <!-- Card 2: TDEE -->
+          <div class="result-card">
+            <h2>TDEE</h2>
+            <div class="value" id="tdee-value">0</div>
+            <small>Total Daily Energy Expenditure (kcal/day)</small>
+          </div>
+
+          <!-- Card 3: Macronutrient Breakdown -->
+          <div class="result-card macros">
+            <h3>Macronutrients (50 / 20 / 30)</h3>
+
+            <div class="result-card macros">
+          <h3>Recommended Daily Macronutrient Intake (50 / 20 / 30)</h3>
+          <p class="macro-description">
+            These are the estimated amounts you should consume daily based on your TDEE:
+          </p>
+            </div>
+
+
+            <div class="macro-row">
+              <div class="label">Carbs</div>
+              <div class="bar-wrap">
+                <div class="bar" id="carb-bar"></div>
+              </div>
+              <div class="meta"><span id="carb-g">0</span> g</div>
+            </div>
+
+            <div class="macro-row">
+              <div class="label">Protein</div>
+              <div class="bar-wrap">
+                <div class="bar" id="protein-bar"></div>
+              </div>
+              <div class="meta"><span id="protein-g">0</span> g</div>
+            </div>
+
+            <div class="macro-row">
+              <div class="label">Fat</div>
+              <div class="bar-wrap">
+                <div class="bar" id="fat-bar"></div>
+              </div>
+              <div class="meta"><span id="fat-g">0</span> g</div>
+            </div>
+          </div>
+        </section>
+
+
+          
+    
+
+  <!-- Footer -->
+  
+    <footer style="background-color: #111; color: #eee; padding: 40px 20px;">
+        <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+
+        
+        <div style="flex: 1; min-width: 220px;">
+            <p>Live Better Everyday with  <br></p>
+            <h3 style="color: #72c59b;">Green Bite</h3>
+            <p style="line-height: 1.6;">
+                Today is the first day
+                of rest of your life. <br>
+                Love your life.. Live your life..
+            </p>
+        </div>
+
+        <div >
+            <img src="./images/GreenBiteLogo.png" alt="logo" width="150" height="150" ><br>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 220px;">
+             <h4>Contact Us</h4>
+            <p> Colombo, Sri Lanka</p>
+            <p>+94 11 225 2250</p>
+            <p>support@greenbite.lk</p>
+        </div>
+        <br>
+        </div>
+
+    <div class="wave"></div>
+    <div class="footer-content">
+      <div class="footer-links">
+
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </div>
+      
+    &copy; GreenBite. All rights reserved. 
+    </div>
+    
+  </footer>
+</body>
+</html>

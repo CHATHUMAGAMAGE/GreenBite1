@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bite | Recipes</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+
+    <link rel="stylesheet" href="./styles/styles.css">
+    <script src="./scripts/recipes.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Neuton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GreenBite ~ Recipes</div>
+      <ul class="nav-links">
+        <li><a href="./index.html" >Home</a></li>
+        <li><a href="./recipes.html" class="active">Recipes</a></li>
+        <li><a href="./NutriCal.html">Nutrition Calculator</a></li>
+        <li><a href="./workouts.html">Workouts</a></li>
+        <li><a href="./mindfullness.html">Mindfulness</a></li>
+        <li><a href="./contact.html">Contact and Feedbacks</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Page Heading -->
+  <section class="page-header">
+        <h1>Healthy Recipes</h1>
+        <h3>Browse simple and nutritious meal ideas.</h3>
+        <div class="recipe-search-box">
+            <label for="recipe-search" class="visually-hidden">Search recipes</label>
+            <input type="text" id="recipe-search" placeholder="Search recipes..." aria-label="Search recipes">
+        </div>
+    </section>
+
+
+  
+
+  <hr style="width: 100%; border: none; height: 1px; background-color: #02C39A; margin: 40px 0;">
+
+  <!-- Recipe Cards -->
+   
+        <section class="recipe-grid">
+          <div class="recipe-card">
+          <img src="./images/salad.webp" alt="Fresh Salad" height="300" width="200" loading="lazy">
+          <h3>Fresh Green Salad</h3>
+          <p>Light, crisp, and full of vitamins.</p>
+          <button class="view-recipe" data-recipe="salad">View Recipe</button>
+          </div>
+
+          <div class="recipe-card">
+          <img src="./images/porridge.webp" alt="Porridge" height="300" width="200" loading="lazy">
+          <h3>Porridge</h3>
+          <p>Warm and comforting, perfect for breakfast.</p>
+          <button class="view-recipe" data-recipe="porridge">View Recipe</button>
+          </div>
+          
+
+
+          <div class="recipe-card">
+          <img src="./images/veganbowl.webp" alt="Vegan Bowl" height="300" width="200" loading="lazy">
+          <h3>Vegan Power Bowl</h3>
+          <p>Protein-packed grains and greens.</p>
+          <button class="view-recipe" data-recipe="veganbowl">View Recipe</button>
+          </div>
+
+          <div class="recipe-card">
+          <img src="./images/greengram-with-rice.webp" alt="Green gram with rice" height="300" width="200" loading="lazy">
+          <h3>Green gram curry with rice</h3>
+          <p>Immunity boosting plant based protein</p>
+          <button class="view-recipe" data-recipe="greengram">View Recipe</button>
+          </div>
+
+        </section>
+        <hr style="width: 100%; border: none; height: 1px; background-color: #02C39A; margin: 40px 0;" loading="lazy">
+        <section class="recipe-grid">
+
+          <div class="recipe-card">
+          <img src="./images/chickpeaWrap.webp" alt="Chickpea Salad Wrap" height="300" width="200" loading="lazy">
+          <h3>Chickpea Salad Wraps</h3>
+          <p>A quick, protein-rich lunch, perfect for meal prep.</p>
+          <button class="view-recipe" data-recipe="chickpeaWrap">View Recipe</button>
+          </div>
+          
+          <div class="recipe-card">
+          <img src="./images/avocado-toast.webp" alt="Avocado Toast with Egg" height="300" width="200" loading="lazy">
+          <h3>Avocado Toast with Egg</h3>
+          <p>A simple, nutrient-dense breakfast or snack.</p>
+          <button class="view-recipe" data-recipe="avocado-toast">View Recipe</button>
+          </div>
+
+          <div class="recipe-card">
+          <img src="./images/oats.webp" alt="Healthy Oat meal" height="300" width="200" loading="lazy">
+          <h3>Heavy Oats meal</h3>
+          <p>A healthy and convenient make-ahead breakfast.</p>
+          <button class="view-recipe" data-recipe="oats">View Recipe</button>
+          </div>
+
+          <div class="recipe-card">
+          <img src="./images/salmon.webp" alt="Baked Salmon with Asparagus" height="300" width="200" loading="lazy">
+          <h3>Baked Salmon & Asparagus</h3>
+          <p>Rich in Omega-3s and ready in 20 minutes.</p>
+          <button class="view-recipe" data-recipe="salmon">View Recipe</button>
+          </div>
+
+        </section>
+    <div id="recipe-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Recipe Title</h2>
+
+        <h3>Ingredients</h3>
+        <ul></ul>
+
+        <h3>Steps</h3>
+        <ol></ol>
+
+       <h3>Nutrition Info</h3>
+        <table></table>
+      </div>
+    </div>
+
+        <!-- Footer -->
+  
+    <footer style="background-color: #111; color: #eee; padding: 40px 20px;">
+        <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+
+        
+        <div style="flex: 1; min-width: 220px;">
+            <p>Live Better Everyday with  <br></p>
+            <h3 style="color: #72c59b;">Green Bite</h3>
+            <p style="line-height: 1.6;">
+                Today is the first day
+                of rest of your life. <br>
+                Love your life.. Live your life..
+            </p>
+        </div>
+
+        <div >
+            <img src="./images/GreenBiteLogo.png" alt="logo" width="150" height="150" ><br>
+        </div>
+
+        
+        <div style="flex: 1; min-width: 220px;">
+             <h4>Contact Us</h4>
+            <p> Colombo, Sri Lanka</p>
+            <p>+94 11 225 2250</p>
+            <p>support@greenbite.lk</p>
+        </div>
+        <br>
+        </div>
+
+    <div class="wave"></div>
+    <div class="footer-content">
+      <div class="footer-links">
+
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </div>
+      
+    &copy; GreenBite. All rights reserved. 
+    </div>
+  </footer>
+   
+
+
+    
+</body>
+</html>

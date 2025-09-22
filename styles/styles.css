@@ -1,0 +1,554 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Neuton', serif;
+  background: #F4F5F7;
+  color: #2F3E46;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Page Header */
+.page-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(135deg, #83C5BE, #2F3E46);
+  color: white;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero {
+  height: 55vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: 
+    linear-gradient(135deg, rgba(47, 62, 70, 0.6), rgba(131, 197, 190, 0.6)),
+    url("../images/bg.webp") center/cover no-repeat;
+  text-align: center;
+  position: relative;
+  padding: 1rem;
+}
+
+.hero {
+  animation: heroZoom 10s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  from { background-size: 100%; }
+  to { background-size: 105%; }
+}
+
+.hero-circle {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #83C5BE, #2F3E46);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  animation: float 4s ease-in-out infinite alternate;
+
+
+  transform: translateY(-30px);
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  padding-top: 4rem;       
+}
+
+
+.page-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-header h3 {
+  font-weight: normal;
+  opacity: 0.9;
+}   
+
+.recipe-search-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+#recipe-search {
+  padding: 0.6rem 1rem;
+  width: 280px;
+  max-width: 80%;
+  border: none;
+  border-radius: 50px;
+  outline: none;
+  font-size: 1rem;
+  font-family: inherit;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(2, 128, 144, 0.7); 
+  backdrop-filter: blur(8px);
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+}
+
+/* Logo */
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Nav links container */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+/* Nav links */
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & active styles */
+.nav-links a:hover {
+  background: rgba(240, 243, 189, 0.2);
+  color: #F4F5F7;
+  transform: translateY(-2px);
+}
+
+.nav-links a.active {
+  background: #F4F5F7;
+  color: #006D77;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+
+
+.hero-circle {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #83C5BE, #2F3E46);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  animation: float 4s ease-in-out infinite alternate;
+}
+
+.slogan-text {
+  font-size: 2rem;
+  font-family: 'Poppins', sans-serif;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.slogan-sub {
+  font-size: 1rem;
+  margin-top: 0.6rem;
+  opacity: 0.9;
+}
+
+/* Smooth glowing text */
+@keyframes glow {
+  from { text-shadow: 0 0 8px #F4F5F7, 0 0 12px #83C5BE; }
+  to   { text-shadow: 0 0 18px #F4F5F7, 0 0 28px #007F8C; }
+}
+
+/* Gentle floating effect for circle */
+@keyframes float {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-10px); }
+}
+
+
+.hero-circle h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+}
+
+/* Health Tip */
+.health-tip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  
+}
+
+.tip-card {
+   flex: 1 1 300px;
+  background: #fff;
+  border: 2px solid #83C5BE;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.tip-card h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #006D77;
+  margin-bottom: 1rem;
+}
+
+#daily-tip {
+  opacity: 0;
+  transform: translateY(5px);
+  animation: fadeInTip 0.6s ease forwards;
+}
+
+@keyframes fadeInTip {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tip-images {
+  flex: 1 1 300px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.tip-images img {
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.tip-images img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  position: relative;
+  background: #006D77;
+  color: #fff;
+  text-align: center;
+  padding-top: 4rem;
+}
+
+footer .wave {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: url("data:image/svg+xml;utf8,<svg viewBox='0 0 500 150' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'><path d='M0.00,49.98 C150.00,150.00 349.53,-50.00 500.00,49.98 L500.00,150.00 L0.00,150.00 Z' style='stroke: none; fill: %23028090;'></path></svg>");
+  background-size: cover;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.footer-logo {
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+footer > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+footer img {
+    margin: 0 auto;
+  }
+
+.newsletter {
+  background: #000000;
+  color: #38975c;
+  padding: 1rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  margin-right: 5px;
+}
+
+.newsletter button {
+  background: #83C5BE;
+  border: none;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.newsletter button:hover {
+  background: #007F8C;
+}
+
+
+
+.recipe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content :center;
+  padding: 1rem;
+}
+
+.recipe-card {
+  flex: 1 1 220px; 
+  min-width: 200px;
+  max-width: 250px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.recipe-card img {
+  width: 100%; 
+  height: auto;
+  border-radius: 10px;
+}
+
+.modal {
+  display: none; 
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  max-width: 600px;
+  width: 90%;
+}
+
+.modal-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.modal-content th,
+.modal-content td {
+  border: 1px solid #CBD5E0;
+  padding: 8px;
+  text-align: left;
+}
+
+.modal-content th {
+  background-color: #83C5BE;
+  color: white;
+}
+
+
+.close-modal {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.view-recipe {
+  background-color: #83C5BE;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.view-recipe:hover {
+  background-color: #007F8C;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links { display: none; flex-direction: column; }
+  .hamburger { display: block; }
+  .hero-circle { width: 200px; height: 200px; }
+  .hero-circle h1 { font-size: 1.2rem; }
+}
+
+@media (max-width: 768px) {
+  footer > div {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.nav-links.show {
+  display: flex;
+  flex-direction: column;
+  background: rgba(2, 128, 144, 0.95);
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  padding: 1rem;
+  border-radius: 10px;
+  animation: slideDown 0.3s ease forwards;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Newsletter Form Styles */
+.newsletter {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+#email {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#subscribe-btn {
+    background-color: #028090;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#subscribe-btn:hover {
+    background-color: #016b79;
+}
+
+/* Hide label visually but keep it accessible to screen readers */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .newsletter {
+        padding: 15px;
+    }
+    
+    #email, #subscribe-btn {
+        width: 100%;
+    }
+}

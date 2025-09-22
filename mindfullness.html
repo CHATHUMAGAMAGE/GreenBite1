@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bite ~ Mind Maker</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/mindfull.css">
+    <script src="./scripts/mindfull.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Neuton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">GreenBite ~ Mind Maker</div>
+            <ul class="nav-links">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./recipes.html">Recipes</a></li>
+                <li><a href="./NutriCal.html">Nutrition Calculator</a></li>
+                <li><a href="./workouts.html">Workouts</a></li>
+                <li><a href="./mindfullness.html" class="active">Mindfulness</a></li>
+                <li><a href="./contact.html">Contact and Feedbacks</a></li>
+            </ul>
+            <div class="hamburger">&#9776;</div>
+        </nav>
+    </header>
+    
+    <section class="page-header">
+        <h1>Mind Maker</h1>
+        <h3>Breath IN peace, Breath OUT noise</h3>
+    </section>
+
+    <!-- Mindfulness Tools Section -->
+    <main id="mindfull-main">
+        <div class="sessionContainer">
+            <!-- Guided Breathing Animation -->
+            <section id="breathing-section">
+                <h2>Guided Breathing</h2>
+                <div id="breathing-circle"></div>
+                <button id="start-breathing">Start Breathing</button>
+            </section>
+
+            <!-- Timer Tool -->
+            <section id="timer-section">
+                <h2>Meditation / Pomodoro Timer</h2>
+                <div>
+                    <label for="session-type">Session Type:</label>
+                    <select id="session-type">
+                        <option value="pomodoro">Pomodoro (25 min)</option>
+                        <option value="meditation">Meditation (10 min)</option>
+                    </select>
+                </div>
+                <div id="timer-display">25:00</div>
+                <button id="start-timer">Start Timer</button>
+                <button id="reset-timer">Reset</button>
+            </section>
+
+            <!-- Ambient Sound Controls - Fixed Version -->
+            <section id="sound-section">
+                <h2>Ambient Sounds</h2>
+                <div class="sound-controls">
+                    <button id="toggle-sound" class="sound-btn">Play Nature Sound</button>
+                    <button id="toggle-sound-2" class="sound-btn">Play Rain Sound</button>
+                    
+                </div>
+                <div id="audio-status" class="audio-status"></div>
+            </section>
+            
+            <!-- Session Tracking -->
+            <section id="session-tracking">
+                <h2>Completed Sessions</h2>
+                <div id="session-count">0</div>
+                <button id="clear-sessions">Clear History</button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #111; color: #eee; padding: 40px 20px;">
+        <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+            <div style="flex: 1; min-width: 220px;">
+                <p>Live Better Everyday with <br></p>
+                <h3 style="color: #72c59b;">Green Bite</h3>
+                <p style="line-height: 1.6;">
+                    Today is the first day
+                    of rest of your life. <br>
+                    Love your life.. Live your life..
+                </p>
+            </div>
+
+            <div>
+                <img src="./images/GreenBiteLogo.png" alt="logo" width="150" height="150"><br>
+            </div>
+
+            <div style="flex: 1; min-width: 220px;">
+                <h4>Contact Us</h4>
+                <p> Colombo, Sri Lanka</p>
+                <p>+94 11 225 2250</p>
+                <p>support@greenbite.lk</p>
+            </div>
+        </div>
+
+        <div class="wave"></div>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="./privacy.html">Privacy</a>
+                <a href="./terms.html">Terms</a>
+            </div>
+            &copy; GreenBite. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
